@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC Engineering College | Admission Help Desk</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="college-info">
+
+            <div class="college-logo">
+                🎓
+            </div>
+
+            <div>
+
+                <h1>ABC Engineering College</h1>
+
+                <h3>Admission Help Desk</h3>
+
+                <p class="subtitle">
+                    Admission Information • Eligibility • Courses • Fee Structure • Hostel • Scholarships • Placements
+                </p>
+
+                <div class="status">
+
+                    <span class="status-dot"></span>
+
+                    Admission Office Online
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="clear-chat">
+            New Chat
+        </button>
+
+    </header>
+
+    <!-- ================= CHAT AREA ================= -->
+
+    <main id="chat-box" class="chat-box">
+
+        <div class="bot-message">
+
+            <div class="bot-name">
+                Admission Office
+            </div>
+
+            <h2>Welcome</h2>
+
+            <p>
+
+                Welcome to the <strong>ABC Engineering College Admission Help Desk.</strong>
+
+                This portal provides official admission-related information
+                including eligibility, admission process, fee structure,
+                hostel facilities, scholarships, required documents and placements.
+
+            </p>
+
+            <br>
+
+            <strong>You can ask about:</strong>
+
+            <ul>
+
+                <li>Admission Process</li>
+
+                <li>Eligibility Criteria</li>
+
+                <li>Courses Offered</li>
+
+                <li>Fee Structure</li>
+
+                <li>Hostel Facilities</li>
+
+                <li>Required Documents</li>
+
+                <li>Scholarships</li>
+
+                <li>Placements</li>
+
+            </ul>
+
+            <br>
+
+            <p>
+
+                Select one of the quick options below or type your own question.
+
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- ================= QUICK QUESTIONS ================= -->
+
+    <section class="quick-buttons">
+
+        <button onclick="document.getElementById('question').value='What is the admission process?'; askQuestion();">
+            Admission
+        </button>
+
+        <button onclick="document.getElementById('question').value='What are the eligibility criteria?'; askQuestion();">
+            Eligibility
+        </button>
+
+        <button onclick="document.getElementById('question').value='Which courses are offered?'; askQuestion();">
+            Courses
+        </button>
+
+        <button onclick="document.getElementById('question').value='What is the fee structure?'; askQuestion();">
+            Fees
+        </button>
+
+        <button onclick="document.getElementById('question').value='Tell me about hostel facilities.'; askQuestion();">
+            Hostel
+        </button>
+
+        <button onclick="document.getElementById('question').value='What documents are required for admission?'; askQuestion();">
+            Documents
+        </button>
+
+        <button onclick="document.getElementById('question').value='What scholarships are available?'; askQuestion();">
+            Scholarships
+        </button>
+
+        <button onclick="document.getElementById('question').value='Tell me about placements.'; askQuestion();">
+            Placements
+        </button>
+
+    </section>
+
+    <!-- ================= INPUT AREA ================= -->
+
+    <section class="input-area">
+
+        <textarea
+            id="question"
+            placeholder="Ask your admission-related question..."
+            rows="1"></textarea>
+
+        <button id="send-btn" onclick="askQuestion()">
+            Send
+        </button>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 ABC Engineering College | Admission Help Desk
+        </p>
+
+        <p class="footer-note">
+
+            Information provided is based on the available college admission data.
+            For official confirmation, kindly contact the Admission Office.
+
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
